@@ -1,0 +1,27 @@
+{
+  "name": "smart_flight_booking_system",
+  "version": "1.0.0",
+  "description": "Smart Flight Booking System",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "tsc": "tsc -w",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "Smart Flight Booking System"
+  ],
+  "author": "Tornike Khutsishvili",
+  "license": "ISC",
+  "dependencies": {
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@vitest/ui": "^4.1.7",
+    "prettier": "^3.8.3",
+    "vite": "^8.0.14",
+    "vitest": "^4.1.7"
+  }
+}

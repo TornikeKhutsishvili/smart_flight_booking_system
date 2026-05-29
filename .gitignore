@@ -1,0 +1,5 @@
+node_modules
+.hintrc
+.env
+dist
+build
